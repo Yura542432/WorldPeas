@@ -1,0 +1,69 @@
+
+.wrapper{
+    margin: 0 auto;
+    max-width: 1440px;
+}
+.World{
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: #000;
+    margin: 167px 0 0 0;
+}
+.bas{
+    display: flex;
+    justify-content:center;
+    margin: 48px 0 0 0;
+}
+.bas .bas_1{
+   font-weight: 600;
+    font-size: 20px;
+    line-height: 130%;
+    color: #fff;
+    background: #426b1f;
+    border-radius: 8px;
+    padding: 19px 32px;
+    
+}
+.img_img_1 {
+    display: flex;
+    gap: 60px;
+}
+.imagines{
+    width: 504px;
+    height: 693px;
+    margin: 156px 0 0 96px;
+    
+
+}
+.imagines_1{
+    width: 780px;
+    height: 480px;
+    margin: 246px 0 0 0;
+}
+.text{
+    width: 85%;
+    display: flex;
+    gap: 150px;
+    margin: 156px auto;
+    
+}
+.text_1{
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 160%;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #000
+}
+.text_2{
+    width: 100%;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 160%;
+    color: #000;
+    }
+
+
